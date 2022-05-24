@@ -10,7 +10,7 @@ Después te mostrará un pequeño menú con las diferentes opciones de juego:
 
 ![](https://github.com/aigora/twE105_2122-a_la_cuarta_va_la_vencida/blob/master/images/WIKI_Menu.PNG)
 
-Si eliges la opción de jugar contra otro humano te pedirá que ingreses su nombre para que quede registrado:
+Si eliges la opción de jugar contra amigo te pedirá que ingreses su nombre para que quede registrado:
 
 ![](https://github.com/aigora/twE105_2122-a_la_cuarta_va_la_vencida/blob/master/images/WIKI_Amigo.PNG)
 
