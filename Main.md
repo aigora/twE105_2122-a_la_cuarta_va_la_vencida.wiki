@@ -1,0 +1,3 @@
+En el archivo main.c tendremos programado el menú del programa, que consta de 2 opciones: jugar contra un amigo o salir del programa. Antes de elegir opciones, tendremos que introducir nuestro nombre, y si elegimos jugar contra un amigo, nos llevará a introducir el nombre de nuestro amigo.
+
+Esta función main es muy simple ya que en ella se llama a la función "humanoVShumano", que es la que realmente hace todo el trabajo. 
