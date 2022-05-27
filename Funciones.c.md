@@ -29,7 +29,7 @@ En este archivo incluiremos el fichero "funciones.h" para poder usar todas las l
 
 `Vector2D calcularDesplazamiento(Vector2D origen, Vector2D destino)`: función que calcular el desplazamiento realizado en función del tamaño de la ventana y las dimensiones de las casillas.
 
-`int calcularMovimientoLegal(Casilla c[][N], Casilla c_origen, Casilla c_destino)`:
+`int calcularMovimientoLegal(Casilla c[][N], Casilla c_origen, Casilla c_destino)`: función que determina si un movimiento intentado es legal o no. Está codificado para todos los tipos de piezas y sus movimientos posibles.
 
 
 
