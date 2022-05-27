@@ -28,5 +28,4 @@ Estructura que sirve para guardar la información de la ventana creada.
 Estructura que sirve para almacenar la información de la partida a medida que se va avanzando en el juego. 
 
 # Funciones
-Tendremos solamente la declaración de la función humanoVShumano, ya que dicha función llamará a todas (o las que llama, llaman a las demás) las demás que se codifican en el archivo "funciones.c"
-
+En este archivo tendremos la declaración de todas las funciones que se usarán en el programa y que se codifican en el archivo "funciones.c"
