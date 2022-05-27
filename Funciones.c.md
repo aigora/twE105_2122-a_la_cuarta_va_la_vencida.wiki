@@ -1,0 +1,12 @@
+En este archivo incluiremos el fichero "funciones.h" para poder usar todas las librerías, variables macro, estructuras y funciones que en ella hay declaradas. 
+
+# Funciones
+`void limpiarPantalla()`: función que sirve para, como su nombre bien indica, limpiar el contenido de la consola. 
+`void iniciarSDL(App *app)`: función que sirve para crear la ventana del juego. Dentro de ella definimos la posibilidad de importar imágenes en formato png y/o jpg.
+`void prepararEscena(App *app)`: función que define el color, en formato RGB, con el que se va a dibujar.
+`void presentarEscena(App *app)`: dibuja y actualiza la escena, si corresponde. 
+`Vector2D calcularCasillaClick(Vector2D tamano_casilla)`: función que nos permite obtener la casilla en la que hemos hecho click con el ratón. Esto se hace habiendo determinado previamente las coordenadas de la ventana en la que hemos hecho el click, y haciendo la conversión teniendo en cuenta el tamaño de la ventana y de las casillas. 
+`_Bool clickCasillaInicial(char tipo1, char tipo2)`: valor booleano (verdadero o falso) que nos indica si el click final e inicial han sido realizados sobre dos casillas del mismo tipo(vacia, con pieza propia o con pieza del rival) o no.
+`int clickPieza(char tipo_pieza, int turno)`: 
+
+
