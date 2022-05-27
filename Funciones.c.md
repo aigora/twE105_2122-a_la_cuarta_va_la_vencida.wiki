@@ -21,7 +21,15 @@ En este archivo incluiremos el fichero "funciones.h" para poder usar todas las l
 
 `void moverPieza(Pieza *p_inicial, Pieza *p_final)`: función que codifica el movimiento de una pieza de una casilla a otra. Realmente lo que se hace es imprimir la textura en la casilla final y borrarla del inicial. 
 
-`int calcularSentido(int dir, Vector2D desp)`: 
+`int calcularSentido(int dir, Vector2D desp)`: función que nos dice en que sentido del movimiento.
+
+`int calcularDireccion(Vector2D desp)`: función que nos dice la dirección del movimiento.
+
+`_Bool calcularMovimientoEnL(Vector2D desp)`: función que nos dice si el movimiento es en L o no (para el movimiento del caballo).
+
+`Vector2D calcularDesplazamiento(Vector2D origen, Vector2D destino)`: función que calcular el desplazamiento realizado en función del tamaño de la ventana y las dimensiones de las casillas.
+
+`int calcularMovimientoLegal(Casilla c[][N], Casilla c_origen, Casilla c_destino)`:
 
 
 
